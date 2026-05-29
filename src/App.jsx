@@ -48,7 +48,7 @@ const mosaicPanels = [
   // Payroll — diagonal drift, laptop/screen feel
   { label: "Payroll",   image: "/assets/branchen/payroll.png",   video: "/assets/branchen/videos/payroll.mp4",   x: 10, y: 74, w: 33, h: 21, z: -60,  px: 0.55, py: 0.80, md: 16, mx: 1.5, my: 1.8, dir: "alternate"         },
   // Industrie — scale pulse, machinery rhythm
-  { label: "Industrie", image: "/assets/branchen/industrie.png", x: 60, y: 70, w: 33, h: 22, z: 40,   px: 0.78, py: 0.82, md: 11, mx: 0.8, my: 0.8, dir: "alternate-reverse" },
+  { label: "Industrie", image: "/assets/branchen/industrie.png", video: "/assets/branchen/videos/industrie.mp4", x: 60, y: 70, w: 33, h: 22, z: 40,   px: 0.78, py: 0.82, md: 11, mx: 0.8, my: 0.8, dir: "alternate-reverse" },
   // Küche — warm organic drift
   { label: "Küche",     image: "/assets/branchen/kueche.png",    video: "/assets/branchen/videos/kuche.mp4",    x: 35, y: 56, w: 21, h: 14, z: -120, px: 0.62, py: 0.68, md: 17, mx: 1.6, my: 2.2, dir: "alternate"         },
 ];
@@ -82,7 +82,7 @@ const VideoPanel = ({ panel }) => {
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="auto"
         onError={() => setVideoError(true)}
         className="panel-video"
       />
